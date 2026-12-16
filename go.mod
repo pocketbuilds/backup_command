@@ -1,4 +1,4 @@
-module backup_command
+module github.com/pocketbuilds/backup_command
 
 go 1.27.4
 
