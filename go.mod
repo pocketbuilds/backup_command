@@ -1,9 +1,9 @@
 module github.com/pocketbuilds/backup_command
 
-go 1.27.4
+go 1.27
 
 require (
-	ganigeorgiev.com/pocketbase/pocketbase v0.43.1
+	ganigeorgiev.com/pocketbase/pocketbase v0.42.3
 	github.com/pocketbuilds/xpb v0.1.0
 	github.com/spf13/cobra v1.10.2
 )
@@ -11,7 +11,7 @@ require (
 require (
 	filippo.io/edwards25519 v1.2.0 // indirect
 	ganigeorgiev.com/fexpr v0.7.0 // indirect
-	ganigeorgiev.com/pocketbase/dbx v1.14.0 // indirect
+	ganigeorgiev.com/pocketbase/dbx v1.13.0 // indirect
 	ganigeorgiev.com/pocketbase/ozzo-validation/v4 v4.4.1 // indirect
 	github.com/BurntSushi/toml v1.4.0 // indirect
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2 // indirect

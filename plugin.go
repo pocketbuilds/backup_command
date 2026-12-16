@@ -1,6 +1,7 @@
 package backupcommand
 
 import (
+	"context"
 	"errors"
 	"fmt"
 	"regexp"
@@ -130,7 +131,7 @@ func (p *Plugin) BackupCommand(app core.App) *cobra.Command {
 // For auto-generated names it captures the name assigned by PocketBase.
 func createBackup(app core.App, name string) (string, error) {
 	if name != "" {
-		if err := app.CreateBackup(name); err != nil {
+		if err := app.CreateBackup(context.Background(), name); err != nil {
 			return "", err
 		}
 		return name, nil
@@ -149,7 +150,7 @@ func createBackup(app core.App, name string) (string, error) {
 	})
 	defer app.OnBackupCreate().Unbind(backupNameCaptureHookId)
 
-	if err := app.CreateBackup(""); err != nil {
+	if err := app.CreateBackup(context.Background(), ""); err != nil {
 		return "", err
 	}
 
